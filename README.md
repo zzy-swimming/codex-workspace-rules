@@ -15,9 +15,12 @@
 ```text
 README.md
 public-global-rules-example.md
+examples/
+  project-agents-example.md
 ```
 
 - `public-global-rules-example.md`：跨项目通用的规则示例，强调协作方式、证据边界和隐私安全。
+- `examples/project-agents-example.md`：项目级 `AGENTS.md` 模板，展示项目规则、确认流程、文件职责和公开边界。
 - `README.md`：说明文件用途、使用方法和限制。
 
 ## 作用域模型
@@ -43,10 +46,22 @@ public-global-rules-example.md
 1. 复制 `public-global-rules-example.md` 的内容。
 2. 按你所使用的 Codex 客户端支持的全局指令入口保存一份私有副本。
 3. 删除不适合自己的规则，补充真正跨项目有效的协作偏好。
-4. 在每个项目目录中单独维护项目规则文件和项目总览文件。
+4. 复制 `examples/project-agents-example.md` 到项目根目录，改名为 `AGENTS.md`，再补充当前项目的长期规则。
 5. 开始任务时，先让 Codex 读取项目规则和项目总览，再读取当前任务材料。
 
 不同 Codex 客户端、版本和工作区配置的全局入口可能不同，因此不要盲目把文件放进未经确认的目录。先确认当前客户端的规则加载方式，再进行复制。
+
+## 项目级规则示例
+
+`examples/project-agents-example.md` 是一个起点，不应该原样套用到所有项目。使用时至少需要补充：
+
+- 项目长期目标和适用范围；
+- 项目总览文件的准确名称；
+- 哪些正式产出需要先确认；
+- 项目特有的文件职责和验收标准；
+- 对外发布时需要检查的隐私边界。
+
+经常变化的进度、临时报错和短期待办应进入项目总览或阶段文档，不要不断追加到 `AGENTS.md`。
 
 ## 验证是否生效
 
