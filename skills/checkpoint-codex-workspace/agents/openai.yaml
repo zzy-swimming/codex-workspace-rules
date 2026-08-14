@@ -1,0 +1,4 @@
+interface:
+  display_name: "建立 Codex 项目检查点"
+  short_description: "在换对话、换模型或交接前收束状态并验证恢复入口"
+  default_prompt: "Use $checkpoint-codex-workspace to prepare this project for a clean handoff or a new Codex conversation."

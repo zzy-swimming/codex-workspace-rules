@@ -1,4 +1,4 @@
 interface:
-  display_name: "初始化 Codex 工作区"
-  short_description: "生成、合并并验证多项目 AGENTS.md 与项目总览文件"
-  default_prompt: "Use $init-codex-workspace to create scoped Codex rules and a project overview for this workspace."
+  display_name: "初始化 Codex 项目连续性工作区"
+  short_description: "生成、合并和脱敏项目规则、状态入口与可选协作模块"
+  default_prompt: "Use $init-codex-workspace to create or repair scoped Codex rules and a recoverable project overview."
